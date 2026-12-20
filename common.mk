@@ -262,7 +262,7 @@ PRODUCT_PACKAGES += \
 # NFC
 ifeq ($(TARGET_USES_ST_NFC),true)
 PRODUCT_PACKAGES += \
-    android.hardware.nfc@1.2-service.st
+    android.hardware.nfc-service.st
 
 PRODUCT_SYSTEM_PROPERTIES += \
     persist.nfc_cfg.config_file_name=libnfc-nci-st.conf

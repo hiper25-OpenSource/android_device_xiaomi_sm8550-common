@@ -205,6 +205,11 @@ DEVICE_MANIFEST_FILE := \
     $(COMMON_PATH)/configs/vintf/manifest_kalama.xml \
     $(COMMON_PATH)/configs/vintf/manifest_xiaomi.xml
 
+ifneq ($(TARGET_USES_ST_NFC),true)
+DEVICE_MANIFEST_FILE += \
+    $(COMMON_PATH)/configs/vintf/manifest_nfc_nxp.xml
+endif
+
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2026-08-01
 
