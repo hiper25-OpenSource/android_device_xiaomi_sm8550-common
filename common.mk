@@ -260,6 +260,11 @@ PRODUCT_PACKAGES += \
     libnfnetlink
 
 # NFC
+ifeq ($(TARGET_USES_ST_NFC),true)
+PRODUCT_PACKAGES += \
+    android.hardware.nfc@1.2-service.st
+endif
+
 PRODUCT_PACKAGES += \
     nqnfcinfo
 
